@@ -10,7 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://nirvanabio.tech/cn">中文官网 ↗</a> &nbsp; / &nbsp;
   <a href="https://nirvanabio.tech/en">Website ↗</a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/company/nirvanabio/">LinkedIn ↗</a> &nbsp; / &nbsp;
   <a href="mailto:contact@nirvanabio.tech">Contact ↗</a>
